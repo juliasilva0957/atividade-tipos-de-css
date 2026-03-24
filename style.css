@@ -1,0 +1,56 @@
+/*criando cards para que não fique algo repetitivo no corpo do codigo, mencionando elas com class */
+	.card {
+		width: 500px;
+		height: fit-content;
+		background-color: aliceblue;
+		/*cor de fundo*/
+		border: solid 2px navy;
+		/*cor e tamanho da borda*/
+		margin: 20px;
+		/*margem*/
+		padding: 40px;
+		/*afastamento*/
+	}
+
+	.border {
+		border-radius: 20px;
+		/*arredondamento*/
+	}
+
+	.title {
+		font-size: 30px;
+		/*tamanho da fonte*/
+	}
+
+	.text {
+		font-family: Arial, Helvetica, sans-serif;
+		/*configuraçao de fonte*/
+	}
+
+	.main-color {
+		color: navy /*cor principal do site*/
+	}
+
+	.mensagem {
+		font-size: 15px; /*tamanho do texto na div mensagem*/
+	}
+
+	.icone1 {
+		width: 100px;
+		height: 100px;
+		background-image: url('https://cdn-icons-png.flaticon.com/512/706/706830.png');
+		/*link do icone*/
+		background-size: cover;
+		/*cobrir todo o espaço do elemento*/
+	}
+
+	.icone2 {
+		width: 100px;
+		/*comprimento*/
+		height: 100px;
+		/*altura*/
+		background-image: url('https://cdn-icons-png.flaticon.com/256/3681/3681928.png');
+		/*'chamando'a imagem via url*/
+		background-size: cover;
+		/*cobrir todo o espaço do elemento*/
+	}
